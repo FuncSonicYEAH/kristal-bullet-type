@@ -6,15 +6,12 @@ A library that adds **bullet hell damage types** to Kristal.
 
 ## Types of Damage
 
-| Type | Color | Effect | | --- | --- | --- |
-
+| Type | Color | Effect |
+| --- | --- | --- |
 | `white` | White (default) | Normal damage |
-
 | `orange` | Orange | Injuries only occur when **standing still**; safely pass through |
-
 | `blue` | Blue | Injuries only occur when **moving**; safely pass through while standing still |
-
-| `green` | Green | **Regenerates health** on contact rather than damage; disappears upon contact and cannot be grazeed |
+| `green` | Green | **Regenerates health** on contact rather than damage; disappears upon contact and cannot be grazed |
 
 - Orange/blue attacks do not trigger damage when safe, nor do they disappear due to 'destroy_on_hit'; they pass directly through souls. 
 - Green attacks default to 1 HP restore, effective on one random selectable teammate; Can be modified via 'heal_amount' or rewrite methods. 
