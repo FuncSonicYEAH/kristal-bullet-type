@@ -1,0 +1,16 @@
+{
+    "id": "bullet_damage_types",
+    "authors": [
+        "dvls"
+    ],
+    "version": "v1.0.0",
+    "engineVer": "v0.11.0-dev",
+
+    // Load after MagicalGlassRedux when it is installed, so its bullet type
+    // implementation can be detected and reused instead of hooked twice.
+    "optionalDependencies": [
+        "magical-glass"
+    ],
+
+    "config": {}
+}
